@@ -42,3 +42,16 @@ action属性的值指定了表单提交到服务器的地址。
   <input type="text" placeholder="cat photo URL">
 </form>
 ```
+* 设置必填字段
+如果你想把一个文本输入字段设置为必填项，在你的input元素中加上required属性
+
+```html
+<input type="text" required placeholder="cat photo URL">
+```
+注意：required属性在Safari浏览器中不起作用。
+## button
+
+```html
+<button type="submit">this button submits the form</button>
+```
+
