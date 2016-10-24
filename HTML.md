@@ -66,7 +66,7 @@ action属性的值指定了表单提交到服务器的地址。
 ```html
 <label><input type="radio" name="indoor-outdoor"> Indoor </label>
 <label><input type="radio" name="indoor-outdoor"> Outdoor </label>
-
+```
 * checkboxes（复选按钮）
 
 复选按钮是input的输入框的另一种类型。
