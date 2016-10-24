@@ -43,6 +43,7 @@ action属性的值指定了表单提交到服务器的地址。
 </form>
 ```
 * 设置必填字段
+
 如果你想把一个文本输入字段设置为必填项，在你的input元素中加上required属性
 
 ```html
@@ -54,4 +55,28 @@ action属性的值指定了表单提交到服务器的地址。
 ```html
 <button type="submit">this button submits the form</button>
 ```
+* radio button(单选按钮)
 
+单选按钮只是input输入框的一种类型。
+
+每一个单选按钮都应该嵌套在它自己的label(标签)元素中。
+
+注意：所有关联的单选按钮应该使用相同的name属性。
+
+```html
+<label><input type="radio" name="indoor-outdoor"> Indoor </label>
+<label><input type="radio" name="indoor-outdoor"> Outdoor </label>
+
+* checkboxes（复选按钮）
+
+复选按钮是input的输入框的另一种类型。
+
+每一个复选按钮都应该嵌套进label元素中。
+
+所有关联的复选按钮应该具有相同的name属性。
+
+```html
+<label><input type="checkbox" name="personality"> Loving</label>
+<label><input type="checkbox" name="personality"> Hate</label>
+<label><input type="checkbox" name="personality"> Plain</label>
+```
