@@ -24,3 +24,21 @@
   <li>Sylvester</li>
 </ol>
 ```
+
+## input(输入)
+占位符(placeholder text)是用户在input(输入)框输入任何东西之前放置在input(输入)框中的预定义文本。
+
+```html
+<input type="text" placeholder="this is placeholder text">
+```
+
+## Web表单(form)
+使用HTML来构建可以跟服务器交互的Web表单(form)，通过给你的form元素添加一个action属性来达到此目的。
+
+action属性的值指定了表单提交到服务器的地址。
+
+```html
+<form action="/submit-cat-photo">
+  <input type="text" placeholder="cat photo URL">
+</form>
+```
